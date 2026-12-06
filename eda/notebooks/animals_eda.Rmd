@@ -11,7 +11,7 @@ output: html_document
 ```{r message=F, warning=F}
 library(tidyverse)
 library(RColorBrewer)
-animals <- read_csv("https://raw.githubusercontent.com/srajabia/DATA205-Final-Project/refs/heads/main/data/processed/animals.csv")
+animals <- read_csv("https://raw.githubusercontent.com/srajabia/DATA205-Final-Project/refs/heads/main/data/processed/animals_clean.csv")
 ```
 
 ```{r}
