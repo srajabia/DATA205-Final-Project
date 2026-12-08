@@ -317,3 +317,25 @@ ggplot(adoptions_2025, aes(x=`as.Date(outcome_date_and_time)`, y=adoptions)) +
     plot.title = element_text(face = "bold", size = 14)
   )
 ```
+
+# For comparison with current animals: length of stay 5 number summary
+
+```{r}
+animals_box |>
+  filter(intake_condition == "NORMAL") |>
+  filter(animal_type == "DOG") |>
+  pull(stay_in_days) |>
+  summary()
+```
+The typical dog stays for around 16 days. Most leave after 29 days. 
+
+
+```{r}
+animals_box |>
+  filter(intake_condition == "NORMAL") |>
+  filter(animal_type == "CAT") |>
+  pull(stay_in_days) |>
+  summary()
+```
+
+The typical cat stays for around 15 days. Most leave after 29 days.
