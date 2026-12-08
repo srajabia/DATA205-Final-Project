@@ -327,7 +327,7 @@ animals_box |>
   pull(stay_in_days) |>
   summary()
 ```
-The typical dog stays for around 16 days. Most leave after 29 days. 
+The typical dog stays for around 16 days. Most leave after 32 days. 
 
 
 ```{r}
@@ -339,3 +339,24 @@ animals_box |>
 ```
 
 The typical cat stays for around 15 days. Most leave after 29 days.
+
+```{r}
+stray_dogs <- animals_box |>
+  filter(animal_type == "DOG") |>
+  filter(intake_type == "STRAY")
+
+ggplot(stray_dogs, aes(x=age_days)) + 
+  geom_histogram() +
+  scale_x_log10()
+```
+
+```{r}
+stray_cats <- animals_box |>
+  filter(animal_type == "CAT") |>
+  filter(intake_type == "STRAY")
+
+ggplot(stray_cats, aes(x=age_days)) + 
+  geom_histogram() +
+  scale_x_log10()
+```
+
