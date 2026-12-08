@@ -360,3 +360,22 @@ ggplot(stray_cats, aes(x=age_days)) +
   scale_x_log10()
 ```
 
+```{r}
+# Strays (Adopted)
+stray_dogs |>
+  count(microchip_scan_info == "POSITIVE") |>
+  mutate(percent = round(n/sum(n)*100,1))
+```
+
+Stray dogs that were put up for adoption mostly are not microchipped.
+
+```{r}
+animalsYearEnd |>
+  filter(animal_type == "DOG") |>
+  filter(intake_type == "STRAY") |>
+  filter(outcome_type == "RTO") |>
+  count(microchip_scan_info == "POSITIVE") |>
+  mutate(percent = round(n/sum(n)*100, 1))
+```
+
+Over half of strays that returned to their owners were microchipped. 
