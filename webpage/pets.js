@@ -1,7 +1,7 @@
 const featuredContainer = document.getElementById("featured-pets");
 const container = document.getElementById("pets");
 
-fetch("../data/processed/current_predictions.json")
+fetch("./data/processed/current_predictions.json")
     .then(response => response.json())
     .then(pets => pets.sort((a, b) => new Date(a.intake_date_and_time) - new Date(b.intake_date_and_time))
         .forEach(pet => {
