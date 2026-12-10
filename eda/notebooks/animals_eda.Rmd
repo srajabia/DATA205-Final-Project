@@ -371,6 +371,17 @@ ggplot(stray_cats, aes(x=age_days)) +
 ```
 
 ```{r}
+stray_cats <- animals_box |>
+  filter(animal_type == "CAT") |>
+  filter(intake_type == "OWNER SUR")
+
+ggplot(stray_cats, aes(x=age_days)) + 
+  geom_histogram() +
+  scale_x_log10()
+```
+
+
+```{r}
 # Strays (Adopted)
 stray_dogs |>
   count(microchip_scan_info == "POSITIVE") |>
