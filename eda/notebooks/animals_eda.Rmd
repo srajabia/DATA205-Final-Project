@@ -65,11 +65,21 @@ ggplot(counts, aes(x=fct_reorder(animal_type, count, .desc = T), y=count, fill =
   geom_col() + 
   labs(
     title = "Shelter Intake Counts by Animal Type (2017-2026)",
-    x= "Animal Type",
-    y= "Count", 
+    x= "",
+    y= "Animal Count", 
     caption = "Source: Montgomery County Animal Services & Adoption Center"
   ) +
-  scale_fill_brewer(name = "Intake Type", palette = "Dark2") +
+  scale_fill_manual(name = "Intake Type", 
+                    values = c("#7570B3FF",
+                               "#66A61EFF", 
+                               "#E6AB02FF",
+                               "#D95F02FF", 
+                               "#1B9E77FF"),
+                    labels = c("Euthanasia Request",
+                              "Owner Confiscated",
+                              "Other",
+                              "Owner Surrendered",
+                              "Stray")) +
   theme_minimal() +
   theme(plot.title = element_text(face = "bold"))
 ```
