@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+   
    <head>
       <link rel="stylesheet" href="./webpage/style.css">
       <link rel="icon" type="image/x-icon" href="">
@@ -7,13 +8,39 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <title> Adoptable Pets </title>
    </head>
+   
    <body>
-      <h1 class="title">Featured Pets</h1>
+      <div class="stats-box"> 
+         <p>In the Montgomery County Animal Services and Adoption Center:</p>
+         <div class="stat">
+            The typical <strong>cat</strong> stays for around <span class="highlighted"><strong>15 days</strong></span>. Most leave after <span class="featured"><strong>29 days</strong></span>.
+         </div>
+         <div class="stat">
+            The typical <strong>dog</strong> stays for around <span class="highlighted"><strong>16 days</strong></span>. Most leave after <span class="featured"><strong>32 days</strong></span>.
+         </div>  
+      </div>
+      
+      <div class="help-box">
+         <h1 class="title">Want to help lower the wait?</h1>
+         <p class="description">The dogs and cats on this page are currently available for adoption. You can help reduce overcrowding by:<br> 
+            <br><strong>Adopting:</strong> Give a permanent home to a shelter pet and immediately free up a kennel.
+            <br><strong>Fostering:</strong> Provide a temporary safe haven for an animal in need- all resources provided for free.
+            <br><strong>Spreading the word:</strong> Share this page to help these pets be seen and increase their chances of adoption! <br>
+            <br> Click the cards below to see more info.
+            <br><span class="normal">Green</span> indicates predicted stays below the median for that animal type.
+            <br><span class="highlighted">Yellow</span> indicates predicted stays longer than the median for that animal type. 
+            <br><span class="featured">Red</span> indicates predicted stays longer than most for that animal type.
+         </p>
+      </div>
+
+      <h1 class="title">Featured Pets: Perfect for fostering!</h1>
+      <p class="description">These pets are predicted to stay a while and would be wonderful friends for fosters.<p>
       <div id="featured-pets"></div>    
-      <h1 class="title"> Adoptable Pets </h1>
+      <h1 class="title"> All Other Pets </h1>
       <div id="pets"></div>
       <script src="./webpage/pets.js"></script>
    </body>
+   
    <footer>
         <div class="footer-box">
             <span>All data used is owned by the Montgomery County Office of Animal Services.</span>

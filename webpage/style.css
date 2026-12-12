@@ -1,10 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Parkinsans:wght@300..800&display=swap');
+
 body {
-    font-family: "Gill Sans", "Gill Sans MT", Calibri, sans-serif;
+    font-family: "Parkinsans", sans-serif;
     background-color: rgb(245, 255, 252);
 }
 
 .title {
     text-align: center;
+    font-weight: 500;
+}
+
+.description {
+    text-align: center;
+}
+
+.stats-box {
+    margin: 50px 30px;
+    margin-bottom: 80px;  
+}
+
+.stats-box p {
+    font-size: 1.7rem;
+    font-weight: 500;
+}
+
+.stat {
+    text-align: center;
+    font-size: 1.3rem;
+}
+
+.help-box {
+    margin: 50px 30px;
+    margin-bottom: 80px;
+}
+
+#featured-pets {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
 }
 
 #pets {
@@ -13,26 +46,38 @@ body {
   gap: 20px;
 } 
 
-#featured-pets {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 20px;
-}
-
 .pet-card {
-  border: 1px solid #8ce5c3;
+  border: 1px solid #77e775;
+  background-color: #77e77510;
   border-radius: 8px;
   padding: 12px;
   text-align: center;
   transition: 0.3s ease;
+  font-weight: bold;
+}
+
+.normal {
+    color: #77e775;
+}
+
+.featured {
+    color: #ff2752;
 }
 
 .pet-card.featured {
      border: 1px solid #ff2752;
+     background-color: #ff275210;
+     color: black;
+}
+
+.highlighted {
+    color: #dac401;
 }
 
 .pet-card.highlighted {
-  border: 1px solid #b6bc00;
+  border: 1px solid #dac401;
+  background-color: #dac40110;
+  color: black;
 }
 
 .pet-card:hover {
