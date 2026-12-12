@@ -2,7 +2,7 @@
 
 body {
     font-family: "Parkinsans", sans-serif;
-    background-color: rgb(245, 255, 252);
+    background-color: rgb(255, 252, 232);
 }
 
 .title {
@@ -41,19 +41,19 @@ body {
 }
 
 #pets {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
 } 
 
 .pet-card {
-  border: 1px solid #77e775;
-  background-color: #77e77510;
-  border-radius: 8px;
-  padding: 12px;
-  text-align: center;
-  transition: 0.3s ease;
-  font-weight: bold;
+    border: 1px solid #77e775;
+    background-color: #77e77510;
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+    transition: 0.3s ease;
+    font-weight: bold;
 }
 
 .normal {
@@ -65,9 +65,9 @@ body {
 }
 
 .pet-card.featured {
-     border: 1px solid #ff2752;
-     background-color: #ff275210;
-     color: black;
+    border: 1px solid #ff2752;
+    background-color: #ff275210;
+    color: black;
 }
 
 .highlighted {
@@ -75,9 +75,9 @@ body {
 }
 
 .pet-card.highlighted {
-  border: 1px solid #dac401;
-  background-color: #dac40110;
-  color: black;
+    border: 1px solid #dac401;
+    background-color: #dac40110;
+    color: black;
 }
 
 .pet-card:hover {
@@ -85,10 +85,10 @@ body {
 }
 
 .pet-card img {
-  width: 100%;
-  height: 180px;
-  object-fit: cover;
-  border-radius: 6px;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
 }
 
 .card-link {
