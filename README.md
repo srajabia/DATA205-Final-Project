@@ -4,3 +4,5 @@ The MCASAC is facing severe overcrowding. There are more animals coming in than 
 
 Adoption webpage link: https://srajabia.github.io/DATA205-Final-Project/<br>
 Tableau map link: https://public.tableau.com/app/profile/sam.r1078/viz/intakes_percap_map/Sheet1?publish=yes
+
+<img src="https://24petconnect.com/image/723140605" alt="Lucy the Dog">
