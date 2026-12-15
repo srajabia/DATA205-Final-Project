@@ -1,5 +1,51 @@
 [
   {
+    "animal_identification_number":"A550621",
+    "intake_type":"RETURN",
+    "intake_date_and_time":"2026-12-14T00:00:00.000",
+    "intake_month":"December",
+    "petname":"TURKEY",
+    "animal_type":"DOG",
+    "breed_of_animal":"SIBERIAN HUSKY \/ MIX",
+    "primary_breed":"SIBERIAN HUSKY",
+    "secondary_breed":"OTHER",
+    "mixed_breed":true,
+    "color_of_animal":"TRI\/BROWN \/ WHITE",
+    "primary_color":"OTHER",
+    "secondary_color":"BROWN",
+    "multicolored":true,
+    "animal_size":"MED",
+    "sex_of_animal":"M",
+    "fixed":true,
+    "age_days":730.0,
+    "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A550621&location=MONT",
+    "info_link":"24petconnect.com\/DetailsMain\/MONT\/A550621",
+    "pred_stay_days":6.0951001171
+  },
+  {
+    "animal_identification_number":"A551922",
+    "intake_type":"RETURN",
+    "intake_date_and_time":"2026-12-14T00:00:00.000",
+    "intake_month":"December",
+    "petname":"YOGI",
+    "animal_type":"DOG",
+    "breed_of_animal":"LABRADOR RETR \/ MIX",
+    "primary_breed":"LABRADOR RETR",
+    "secondary_breed":"OTHER",
+    "mixed_breed":true,
+    "color_of_animal":"TRICOLOR",
+    "primary_color":"OTHER",
+    "secondary_color":"NONE",
+    "multicolored":true,
+    "animal_size":"LARGE",
+    "sex_of_animal":"M",
+    "fixed":true,
+    "age_days":730.0,
+    "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551922&location=MONT",
+    "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551922",
+    "pred_stay_days":11.902571397
+  },
+  {
     "animal_identification_number":"A550755",
     "intake_type":"RETURN",
     "intake_date_and_time":"2026-12-13T00:00:00.000",
@@ -20,7 +66,7 @@
     "age_days":1095.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A550755&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A550755",
-    "pred_stay_days":5.1734808696
+    "pred_stay_days":5.7855670242
   },
   {
     "animal_identification_number":"A551921",
@@ -43,7 +89,7 @@
     "age_days":1460.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551921&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551921",
-    "pred_stay_days":22.269564495
+    "pred_stay_days":20.4857351774
   },
   {
     "animal_identification_number":"A551924",
@@ -66,7 +112,7 @@
     "age_days":2920.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551924&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551924",
-    "pred_stay_days":17.7128208829
+    "pred_stay_days":15.8134381516
   },
   {
     "animal_identification_number":"A542376",
@@ -89,7 +135,30 @@
     "age_days":1825.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A542376&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A542376",
-    "pred_stay_days":11.3577588103
+    "pred_stay_days":6.4921169633
+  },
+  {
+    "animal_identification_number":"A525614",
+    "intake_type":"OWNER SUR",
+    "intake_date_and_time":"2026-12-10T00:00:00.000",
+    "intake_month":"December",
+    "petname":"FILI",
+    "animal_type":"CAT",
+    "breed_of_animal":"DOMESTIC SH",
+    "primary_breed":"DOMESTIC SH",
+    "secondary_breed":"NONE",
+    "mixed_breed":false,
+    "color_of_animal":"ORANGE TAB \/ WHITE",
+    "primary_color":"RED",
+    "secondary_color":"WHITE",
+    "multicolored":true,
+    "animal_size":"SMALL",
+    "sex_of_animal":"M",
+    "fixed":true,
+    "age_days":1460.0,
+    "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A525614&location=MONT",
+    "info_link":"24petconnect.com\/DetailsMain\/MONT\/A525614",
+    "pred_stay_days":18.1682695587
   },
   {
     "animal_identification_number":"A551739",
@@ -112,7 +181,7 @@
     "age_days":365.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551739&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551739",
-    "pred_stay_days":7.7771372275
+    "pred_stay_days":8.1767458556
   },
   {
     "animal_identification_number":"A511562",
@@ -135,7 +204,7 @@
     "age_days":1095.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A511562&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A511562",
-    "pred_stay_days":15.6358484153
+    "pred_stay_days":17.6830781186
   },
   {
     "animal_identification_number":"A551717",
@@ -158,7 +227,7 @@
     "age_days":4015.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551717&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551717",
-    "pred_stay_days":29.3640516773
+    "pred_stay_days":36.0498824369
   },
   {
     "animal_identification_number":"A551564",
@@ -181,7 +250,7 @@
     "age_days":1460.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551564&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551564",
-    "pred_stay_days":34.3077253116
+    "pred_stay_days":30.7050724197
   },
   {
     "animal_identification_number":"A551563",
@@ -204,7 +273,7 @@
     "age_days":3285.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551563&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551563",
-    "pred_stay_days":15.2364848534
+    "pred_stay_days":20.6064006909
   },
   {
     "animal_identification_number":"A551637",
@@ -227,7 +296,7 @@
     "age_days":1460.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551637&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551637",
-    "pred_stay_days":19.7746009294
+    "pred_stay_days":23.9156175015
   },
   {
     "animal_identification_number":"A551613",
@@ -250,7 +319,7 @@
     "age_days":2920.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551613&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551613",
-    "pred_stay_days":31.7649543552
+    "pred_stay_days":37.9722778292
   },
   {
     "animal_identification_number":"A551623",
@@ -273,30 +342,7 @@
     "age_days":485.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551623&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551623",
-    "pred_stay_days":11.873043713
-  },
-  {
-    "animal_identification_number":"A551534",
-    "intake_type":"OWNER SUR",
-    "intake_date_and_time":"2026-12-01T00:00:00.000",
-    "intake_month":"December",
-    "petname":"VENUS",
-    "animal_type":"DOG",
-    "breed_of_animal":"LABRADOR RETR \/ MIX",
-    "primary_breed":"LABRADOR RETR",
-    "secondary_breed":"OTHER",
-    "mixed_breed":true,
-    "color_of_animal":"BLACK \/ WHITE",
-    "primary_color":"BLACK",
-    "secondary_color":"WHITE",
-    "multicolored":true,
-    "animal_size":"MED",
-    "sex_of_animal":"F",
-    "fixed":true,
-    "age_days":1825.0,
-    "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551534&location=MONT",
-    "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551534",
-    "pred_stay_days":17.3678646459
+    "pred_stay_days":13.0662242243
   },
   {
     "animal_identification_number":"A551520",
@@ -319,7 +365,7 @@
     "age_days":730.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551520&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551520",
-    "pred_stay_days":15.6278837716
+    "pred_stay_days":16.3236460561
   },
   {
     "animal_identification_number":"A551555",
@@ -342,30 +388,30 @@
     "age_days":1825.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551555&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551555",
-    "pred_stay_days":25.024143676
+    "pred_stay_days":28.0712525068
   },
   {
-    "animal_identification_number":"A544939",
+    "animal_identification_number":"A551534",
     "intake_type":"OWNER SUR",
-    "intake_date_and_time":"2026-11-30T00:00:00.000",
-    "intake_month":"November",
-    "petname":"JULIA",
-    "animal_type":"CAT",
-    "breed_of_animal":"DOMESTIC SH",
-    "primary_breed":"DOMESTIC SH",
-    "secondary_breed":"NONE",
-    "mixed_breed":false,
-    "color_of_animal":"BRN TABBY",
-    "primary_color":"BROWN",
-    "secondary_color":"NONE",
-    "multicolored":false,
+    "intake_date_and_time":"2026-12-01T00:00:00.000",
+    "intake_month":"December",
+    "petname":"VENUS",
+    "animal_type":"DOG",
+    "breed_of_animal":"LABRADOR RETR \/ MIX",
+    "primary_breed":"LABRADOR RETR",
+    "secondary_breed":"OTHER",
+    "mixed_breed":true,
+    "color_of_animal":"BLACK \/ WHITE",
+    "primary_color":"BLACK",
+    "secondary_color":"WHITE",
+    "multicolored":true,
     "animal_size":"MED",
     "sex_of_animal":"F",
     "fixed":true,
-    "age_days":730.0,
-    "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A544939&location=MONT",
-    "info_link":"24petconnect.com\/DetailsMain\/MONT\/A544939",
-    "pred_stay_days":22.8688066185
+    "age_days":1825.0,
+    "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551534&location=MONT",
+    "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551534",
+    "pred_stay_days":16.9584271615
   },
   {
     "animal_identification_number":"A551467",
@@ -388,7 +434,7 @@
     "age_days":395.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551467&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551467",
-    "pred_stay_days":15.28737937
+    "pred_stay_days":15.7655382346
   },
   {
     "animal_identification_number":"A551438",
@@ -411,7 +457,7 @@
     "age_days":395.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551438&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551438",
-    "pred_stay_days":27.8961447522
+    "pred_stay_days":23.4323024193
   },
   {
     "animal_identification_number":"A551335",
@@ -434,7 +480,7 @@
     "age_days":575.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551335&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551335",
-    "pred_stay_days":18.3543246905
+    "pred_stay_days":18.2329020426
   },
   {
     "animal_identification_number":"A551289",
@@ -457,7 +503,7 @@
     "age_days":730.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551289&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551289",
-    "pred_stay_days":16.1609166578
+    "pred_stay_days":18.8080344078
   },
   {
     "animal_identification_number":"A551192",
@@ -480,7 +526,7 @@
     "age_days":575.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A551192&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A551192",
-    "pred_stay_days":30.0649747074
+    "pred_stay_days":27.9936204278
   },
   {
     "animal_identification_number":"A529058",
@@ -503,7 +549,7 @@
     "age_days":2190.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A529058&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A529058",
-    "pred_stay_days":21.0568621645
+    "pred_stay_days":20.2236159584
   },
   {
     "animal_identification_number":"A545299",
@@ -526,7 +572,7 @@
     "age_days":1095.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A545299&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A545299",
-    "pred_stay_days":10.8288001773
+    "pred_stay_days":7.148949598
   },
   {
     "animal_identification_number":"A550820",
@@ -549,7 +595,7 @@
     "age_days":240.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A550820&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A550820",
-    "pred_stay_days":11.318103205
+    "pred_stay_days":12.0537359041
   },
   {
     "animal_identification_number":"A550707",
@@ -572,7 +618,7 @@
     "age_days":1825.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A550707&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A550707",
-    "pred_stay_days":16.1818424503
+    "pred_stay_days":14.0929148878
   },
   {
     "animal_identification_number":"A550672",
@@ -595,7 +641,7 @@
     "age_days":2555.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A550672&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A550672",
-    "pred_stay_days":24.314594086
+    "pred_stay_days":23.4894372138
   },
   {
     "animal_identification_number":"A540092",
@@ -618,7 +664,7 @@
     "age_days":730.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A540092&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A540092",
-    "pred_stay_days":18.4980584817
+    "pred_stay_days":18.4456267318
   },
   {
     "animal_identification_number":"A550404",
@@ -641,7 +687,7 @@
     "age_days":2555.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A550404&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A550404",
-    "pred_stay_days":42.7069225363
+    "pred_stay_days":45.5722821768
   },
   {
     "animal_identification_number":"A550433",
@@ -664,30 +710,7 @@
     "age_days":395.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A550433&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A550433",
-    "pred_stay_days":19.3415543197
-  },
-  {
-    "animal_identification_number":"A550247",
-    "intake_type":"STRAY",
-    "intake_date_and_time":"2026-10-29T00:00:00.000",
-    "intake_month":"October",
-    "petname":"TJ DORITO",
-    "animal_type":"DOG",
-    "breed_of_animal":"AM PIT BULL TER \/ MIX",
-    "primary_breed":"PIT BULL",
-    "secondary_breed":"OTHER",
-    "mixed_breed":true,
-    "color_of_animal":"BLACK \/ WHITE",
-    "primary_color":"BLACK",
-    "secondary_color":"WHITE",
-    "multicolored":true,
-    "animal_size":"SMALL",
-    "sex_of_animal":"M",
-    "fixed":true,
-    "age_days":1460.0,
-    "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A550247&location=MONT",
-    "info_link":"24petconnect.com\/DetailsMain\/MONT\/A550247",
-    "pred_stay_days":29.6523861428
+    "pred_stay_days":17.6642221463
   },
   {
     "animal_identification_number":"A550258",
@@ -710,7 +733,30 @@
     "age_days":2190.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A550258&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A550258",
-    "pred_stay_days":23.9893616935
+    "pred_stay_days":27.4111286163
+  },
+  {
+    "animal_identification_number":"A550247",
+    "intake_type":"STRAY",
+    "intake_date_and_time":"2026-10-29T00:00:00.000",
+    "intake_month":"October",
+    "petname":"TJ DORITO",
+    "animal_type":"DOG",
+    "breed_of_animal":"AM PIT BULL TER \/ MIX",
+    "primary_breed":"PIT BULL",
+    "secondary_breed":"OTHER",
+    "mixed_breed":true,
+    "color_of_animal":"BLACK \/ WHITE",
+    "primary_color":"BLACK",
+    "secondary_color":"WHITE",
+    "multicolored":true,
+    "animal_size":"SMALL",
+    "sex_of_animal":"M",
+    "fixed":true,
+    "age_days":1460.0,
+    "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A550247&location=MONT",
+    "info_link":"24petconnect.com\/DetailsMain\/MONT\/A550247",
+    "pred_stay_days":26.3307875056
   },
   {
     "animal_identification_number":"A527908",
@@ -733,7 +779,7 @@
     "age_days":1460.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A527908&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A527908",
-    "pred_stay_days":48.9462999972
+    "pred_stay_days":51.1203026494
   },
   {
     "animal_identification_number":"A549719",
@@ -756,7 +802,7 @@
     "age_days":425.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A549719&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A549719",
-    "pred_stay_days":22.236830014
+    "pred_stay_days":24.073168866
   },
   {
     "animal_identification_number":"A503551",
@@ -779,7 +825,7 @@
     "age_days":1460.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A503551&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A503551",
-    "pred_stay_days":28.4994448835
+    "pred_stay_days":25.5973102524
   },
   {
     "animal_identification_number":"A538717",
@@ -802,7 +848,7 @@
     "age_days":730.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A538717&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A538717",
-    "pred_stay_days":26.6213096476
+    "pred_stay_days":27.7611987247
   },
   {
     "animal_identification_number":"A500928",
@@ -825,7 +871,7 @@
     "age_days":1825.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A500928&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A500928",
-    "pred_stay_days":27.7564499183
+    "pred_stay_days":27.5648682351
   },
   {
     "animal_identification_number":"A548453",
@@ -848,7 +894,7 @@
     "age_days":730.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A548453&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A548453",
-    "pred_stay_days":26.8247537963
+    "pred_stay_days":25.8650425672
   },
   {
     "animal_identification_number":"A516820",
@@ -871,7 +917,7 @@
     "age_days":2190.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A516820&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A516820",
-    "pred_stay_days":7.5453720461
+    "pred_stay_days":8.8274926199
   },
   {
     "animal_identification_number":"A542143",
@@ -894,7 +940,7 @@
     "age_days":1095.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A542143&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A542143",
-    "pred_stay_days":5.7342720641
+    "pred_stay_days":4.8324177238
   },
   {
     "animal_identification_number":"A548825",
@@ -917,30 +963,7 @@
     "age_days":730.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A548825&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A548825",
-    "pred_stay_days":33.2533634973
-  },
-  {
-    "animal_identification_number":"A543240",
-    "intake_type":"RETURN",
-    "intake_date_and_time":"2026-09-22T00:00:00.000",
-    "intake_month":"September",
-    "petname":"RUBY",
-    "animal_type":"DOG",
-    "breed_of_animal":"AM PIT BULL TER",
-    "primary_breed":"PIT BULL",
-    "secondary_breed":"NONE",
-    "mixed_breed":false,
-    "color_of_animal":"BLACK \/ WHITE",
-    "primary_color":"BLACK",
-    "secondary_color":"WHITE",
-    "multicolored":true,
-    "animal_size":"LARGE",
-    "sex_of_animal":"F",
-    "fixed":true,
-    "age_days":1825.0,
-    "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A543240&location=MONT",
-    "info_link":"24petconnect.com\/DetailsMain\/MONT\/A543240",
-    "pred_stay_days":15.668599248
+    "pred_stay_days":36.6071298631
   },
   {
     "animal_identification_number":"A548776",
@@ -963,30 +986,30 @@
     "age_days":730.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A548776&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A548776",
-    "pred_stay_days":42.4094589378
+    "pred_stay_days":40.2130733721
   },
   {
-    "animal_identification_number":"A548206",
-    "intake_type":"BOARDING",
-    "intake_date_and_time":"2026-09-08T00:00:00.000",
+    "animal_identification_number":"A543240",
+    "intake_type":"RETURN",
+    "intake_date_and_time":"2026-09-22T00:00:00.000",
     "intake_month":"September",
-    "petname":"BLUE LAGOON",
-    "animal_type":"CAT",
-    "breed_of_animal":"DOMESTIC SH",
-    "primary_breed":"DOMESTIC SH",
+    "petname":"RUBY",
+    "animal_type":"DOG",
+    "breed_of_animal":"AM PIT BULL TER",
+    "primary_breed":"PIT BULL",
     "secondary_breed":"NONE",
     "mixed_breed":false,
-    "color_of_animal":"GRAY \/ WHITE",
-    "primary_color":"GRAY",
+    "color_of_animal":"BLACK \/ WHITE",
+    "primary_color":"BLACK",
     "secondary_color":"WHITE",
     "multicolored":true,
-    "animal_size":"SMALL",
-    "sex_of_animal":"M",
+    "animal_size":"LARGE",
+    "sex_of_animal":"F",
     "fixed":true,
-    "age_days":730.0,
-    "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A548206&location=MONT",
-    "info_link":"24petconnect.com\/DetailsMain\/MONT\/A548206",
-    "pred_stay_days":21.1471921097
+    "age_days":1825.0,
+    "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A543240&location=MONT",
+    "info_link":"24petconnect.com\/DetailsMain\/MONT\/A543240",
+    "pred_stay_days":12.9359855307
   },
   {
     "animal_identification_number":"A525105",
@@ -1009,7 +1032,7 @@
     "age_days":2190.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A525105&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A525105",
-    "pred_stay_days":35.5158707793
+    "pred_stay_days":32.5302515938
   },
   {
     "animal_identification_number":"A523503",
@@ -1032,7 +1055,7 @@
     "age_days":1825.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A523503&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A523503",
-    "pred_stay_days":58.812828998
+    "pred_stay_days":47.2750203062
   },
   {
     "animal_identification_number":"A528315",
@@ -1055,7 +1078,7 @@
     "age_days":2555.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A528315&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A528315",
-    "pred_stay_days":108.1588602983
+    "pred_stay_days":77.3504984048
   },
   {
     "animal_identification_number":"A547114",
@@ -1078,7 +1101,7 @@
     "age_days":1460.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A547114&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A547114",
-    "pred_stay_days":11.3350436599
+    "pred_stay_days":11.3612356888
   },
   {
     "animal_identification_number":"A540316",
@@ -1101,7 +1124,7 @@
     "age_days":1095.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A540316&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A540316",
-    "pred_stay_days":55.0764298125
+    "pred_stay_days":60.0536740803
   },
   {
     "animal_identification_number":"A546529",
@@ -1124,7 +1147,7 @@
     "age_days":2920.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A546529&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A546529",
-    "pred_stay_days":33.4557225352
+    "pred_stay_days":31.6221033542
   },
   {
     "animal_identification_number":"A545712",
@@ -1147,7 +1170,7 @@
     "age_days":1095.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A545712&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A545712",
-    "pred_stay_days":38.7452938154
+    "pred_stay_days":29.8370662152
   },
   {
     "animal_identification_number":"A545049",
@@ -1170,7 +1193,7 @@
     "age_days":3285.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A545049&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A545049",
-    "pred_stay_days":37.1389994196
+    "pred_stay_days":35.736239009
   },
   {
     "animal_identification_number":"A544067",
@@ -1193,7 +1216,7 @@
     "age_days":730.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A544067&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A544067",
-    "pred_stay_days":34.5843612277
+    "pred_stay_days":34.1126057906
   },
   {
     "animal_identification_number":"A534493",
@@ -1216,6 +1239,6 @@
     "age_days":3285.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A534493&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A534493",
-    "pred_stay_days":11.2286615987
+    "pred_stay_days":10.4921759931
   }
 ]
