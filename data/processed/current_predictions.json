@@ -23,6 +23,29 @@
     "pred_stay_days":6.2438208199
   },
   {
+    "animal_identification_number":"A550430",
+    "intake_type":"RETURN",
+    "intake_date_and_time":"2026-12-27T00:00:00.000",
+    "intake_month":"December",
+    "petname":"FITZ",
+    "animal_type":"DOG",
+    "breed_of_animal":"AMER BULLDOG",
+    "primary_breed":"AMER BULLDOG",
+    "secondary_breed":"NONE",
+    "mixed_breed":false,
+    "color_of_animal":"WHITE \/ BLACK",
+    "primary_color":"WHITE",
+    "secondary_color":"BLACK",
+    "multicolored":true,
+    "animal_size":"MED",
+    "sex_of_animal":"M",
+    "fixed":true,
+    "age_days":240.0,
+    "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A550430&location=MONT",
+    "info_link":"24petconnect.com\/DetailsMain\/MONT\/A550430",
+    "pred_stay_days":3.4102821857
+  },
+  {
     "animal_identification_number":"A550621",
     "intake_type":"RETURN",
     "intake_date_and_time":"2026-12-27T00:00:00.000",
@@ -44,29 +67,6 @@
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A550621&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A550621",
     "pred_stay_days":8.0151361911
-  },
-  {
-    "animal_identification_number":"A550430",
-    "intake_type":"RETURN",
-    "intake_date_and_time":"2026-12-27T00:00:00.000",
-    "intake_month":"December",
-    "petname":"FITZ",
-    "animal_type":"DOG",
-    "breed_of_animal":"AMER BULLDOG",
-    "primary_breed":"AMER BULLDOG",
-    "secondary_breed":"NONE",
-    "mixed_breed":false,
-    "color_of_animal":"WHITE \/ BLACK",
-    "primary_color":"WHITE",
-    "secondary_color":"BLACK",
-    "multicolored":true,
-    "animal_size":"MED",
-    "sex_of_animal":"M",
-    "fixed":true,
-    "age_days":210.0,
-    "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A550430&location=MONT",
-    "info_link":"24petconnect.com\/DetailsMain\/MONT\/A550430",
-    "pred_stay_days":4.6993520751
   },
   {
     "animal_identification_number":"A552269",
@@ -132,10 +132,10 @@
     "animal_size":"MED",
     "sex_of_animal":"F",
     "fixed":true,
-    "age_days":240.0,
+    "age_days":270.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A552237&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A552237",
-    "pred_stay_days":10.7909371056
+    "pred_stay_days":9.3588358516
   },
   {
     "animal_identification_number":"A550050",
@@ -155,10 +155,10 @@
     "animal_size":"LARGE",
     "sex_of_animal":"F",
     "fixed":true,
-    "age_days":605.0,
+    "age_days":635.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A550050&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A550050",
-    "pred_stay_days":34.5133574391
+    "pred_stay_days":36.035324632
   },
   {
     "animal_identification_number":"A552131",
@@ -201,10 +201,10 @@
     "animal_size":"LARGE",
     "sex_of_animal":"F",
     "fixed":true,
-    "age_days":365.0,
+    "age_days":395.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A552099&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A552099",
-    "pred_stay_days":15.5967443289
+    "pred_stay_days":13.7232147257
   },
   {
     "animal_identification_number":"A552009",
@@ -546,10 +546,10 @@
     "animal_size":"MED",
     "sex_of_animal":"F",
     "fixed":true,
-    "age_days":395.0,
+    "age_days":425.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A550433&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A550433",
-    "pred_stay_days":21.4401415629
+    "pred_stay_days":14.482010449
   },
   {
     "animal_identification_number":"A494080",
@@ -615,10 +615,10 @@
     "animal_size":"MED",
     "sex_of_animal":"M",
     "fixed":true,
-    "age_days":425.0,
+    "age_days":455.0,
     "url":"petharbor.com\/get_image.asp?res=DETAIL&id=A549719&location=MONT",
     "info_link":"24petconnect.com\/DetailsMain\/MONT\/A549719",
-    "pred_stay_days":24.6408252192
+    "pred_stay_days":26.4472380174
   },
   {
     "animal_identification_number":"A503551",
